@@ -42,7 +42,7 @@ const nour = {
   status:      "🟢 Open to Internships | Open to Collaborate",
   superpower:  "Building AI-powered products that solve real problems",
   learning:    ["Full-Stack Development", "Applied ML/AI", "Startup Execution"],
-  contact:     "nouratef613@gmail.com",
+  contact:     "nouratef613.work@gmail.com",
 };
 ```
 
