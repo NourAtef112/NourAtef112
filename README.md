@@ -1,187 +1,64 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nour Atef</h1>
 
-<!-- Animated Wave Header -->
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Nour%20Atef&fontSize=52&fontColor=fff&animation=twinkling&fontAlignY=36&desc=AI%20Engineer%20in%20the%20Making%20%7C%20CS%20Student%20%40%20EJUST%20%7C%20Builder&descAlignY=58&descSize=18)
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-<!-- Status Badge -->
-<a href="mailto:nouratef613@gmail.com">
-  <img src="https://img.shields.io/badge/🟢%20OPEN%20TO%20WORK-%20Internships%20%7C%20Collaboration-success?style=for-the-badge&labelColor=0d1117" />
-</a>
+## About Me
+- <em>Computer Engineering student at E-JUST (Egypt-Japan University of Science and Technology), Alexandria, graduating March 2028 and working toward an AI/ML Engineer role.</em>
+- <em><b>AI Engineer Intern @ Sprints</b>: review, validation and export for a multi-agent AI study assistant.</em>
+- <em><b>Backend Intern @ Decode Labs</b>: REST APIs with Node.js, Express, Prisma, JWT auth and Jest tests (<a href="https://github.com/NourAtef112/Decodelabs_tasks">Decodelabs_tasks</a>).</em>
+- <em><b><a href="https://github.com/yassinalamelden/ChicFinder">ChicFinder</a></b>: fashion recommendation for local Egyptian brands. I'm the top contributor: fine-tuned FashionCLIP, FAISS similarity search, a FastAPI backend and the AWS deployment (ECS, RDS, EFS, S3, CDK) with GitHub Actions CI/CD.</em>
+- <em><b>PayPal AI Hackathon</b>: built <a href="https://github.com/paypal-hackathon-2026-EJUST/PaypalContractor">Leash</a>, spending guardrails for payroll sent through PayPal Payouts, and the guarded AI agent behind <a href="https://github.com/paypal-hackathon-2026-EJUST/Gameya">Gam'eya</a>, with a Gemini fallback chain and prompt-injection tests.</em>
+- <em><b>Handball AI Analyst</b>: video analysis for a handball club. A bilingual Arabic/English Expo app, a Supabase backend and a computer-vision worker that builds player heatmaps.</em>
+- <em><b><a href="https://github.com/NourAtef112/AIC-Tracker">AIC-Tracker</a></b>: UAV object tracking for the MTC-AIC4 competition with SGLATrack, OSTrack and ONNX export.</em>
+- <em><b><a href="https://github.com/NourAtef112/Hotel-Booking-System">Hotel Booking System</a></b>: FastAPI backend, tested repository layer, Firebase Auth, Docker and Railway deployment.</em>
+- <em>Currently taking the Route Generative AI Diploma (<a href="https://github.com/NourAtef112/GenAI-Projects">GenAI-Projects</a>).</em>
 
-<br/><br/>
-
-<!-- Typing animation -->
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=650&lines=AI+Engineer+in+the+Making;Building+AI-Powered+Products+from+Scratch;CS+Student+%40+EJUST%2C+Alexandria;Python+%7C+ML%2FAI+%7C+Full-Stack;Open+to+Internships+%26+Collaboration)](https://git.io/typing-svg)
-
-<br/>
-
-<!-- Social links -->
-<p>
-  <a href="https://www.linkedin.com/in/nour-atef-450ba7274" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" height="28"/>
-  </a>&nbsp;
-  <a href="mailto:nouratef613@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email%20Me-EA4335?style=flat-square&logo=gmail&logoColor=white" height="28"/>
-  </a>
+## GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=nouratef112"><img src="https://www.gitskins.com/api/section/stats?username=nouratef112&theme=github-dark&mode=dark" alt="nouratef112's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=nouratef112&theme=nightowl&hide_border=true&cache_seconds=86400" alt="nouratef112's GitHub Streak"  />
 </p>
 
-<img src="https://komarev.com/ghpvc/?username=NourAtef112&color=58a6ff&style=flat-square&label=Profile+Views" />
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=nouratef112&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=nouratef112&theme=github-dark&mode=dark" alt="Nour Atef's GitHub Stats" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=nouratef112&theme=github-dark&mode=dark" alt="nouratef112's Activity Graph" />
+</p>
 
-</div>
+## Languages & Tools
 
----
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-## 👋 About Me
+> ## AI & Machine Learning
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/opencv/opencv-original.svg" alt="OpenCV" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" alt="scikit-learn" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="NumPy" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="Pandas" width="48" height="48" style="margin: 4px;" /></p>
 
-```ts
-const nour = {
-  name:        "Nour Atef",
-  role:        ["AI Engineer in the Making", "CS Student", "Startup Founder"],
-  location:    "🌍 Alexandria, Egypt",
-  university:  "Egypt-Japan University of Science and Technology (EJUST)",
-  status:      "🟢 Open to Internships | Open to Collaborate",
-  superpower:  "Building AI-powered products that solve real problems",
-  learning:    ["Full-Stack Development", "Applied ML/AI", "Startup Execution"],
-  contact:     "nouratef613.work@gmail.com",
-};
-```
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/reactnative/reactnative-original.svg" alt="React Native" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-I'm a Computer Engineering student at EJUST, on a focused path toward becoming an AI engineer. My goal is to bridge strong software engineering fundamentals with applied AI — building systems that are not just intelligent, but well-engineered and production-ready.
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/prisma/prisma-original.svg" alt="Prisma" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sqlalchemy/sqlalchemy-original.svg" alt="SQLAlchemy" width="48" height="48" style="margin: 4px;" /></p>
 
-I've gone deep on the core of AI and ML through coursework and hands-on projects — covering data analysis, model development, algorithm design, and practical deployment. But I don't stop at the model. I care about the full stack: how AI integrates into real software, how it scales, and how it actually reaches users.
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" alt="Supabase" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-original.svg" alt="Firebase" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-I learn by doing. I pick up new stacks and techniques in parallel with shipping, which means I'm always a few steps outside my comfort zone — and I prefer it that way.
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-> 🤝 **Open to internships, research opportunities, and collaborations with builders working on things that actually matter.**
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="Linux" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytest/pytest-original.svg" alt="Pytest" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jest/jest-plain.svg" alt="Jest" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/playwright/playwright-original.svg" alt="Playwright" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
----
-
-## 🛠️ Tech Stack & Expertise
-
-### 🤖 AI & Machine Learning *(Primary Focus)*
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![RAG](https://img.shields.io/badge/RAG%20Systems-FF6F00?style=flat-square&logo=openai&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-
-### 🌐 Frontend Development
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer%20Motion-0055FF?style=flat-square&logo=framer&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square&logo=react&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![React Query](https://img.shields.io/badge/React%20Query-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Zustand](https://img.shields.io/badge/Zustand-433E38?style=flat-square&logo=react&logoColor=white)
-![Zod](https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white)
-
-### ⚙️ Backend Development
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
-![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=python&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-FF0000?style=flat-square&logo=redis&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![WebSockets](https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white)
-![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
-
-### 🗄️ Databases & Cloud
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-### 🔧 Dev Tools & Workflow
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-
----
-
-## 💼 What I Bring
+## Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/nour-atef-450ba7274"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="mailto:nouratef613.work@gmail.com?subject=Connecting%20with%20Nour%20Atef"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-| 🤖 AI & ML | ⚙️ Backend | 🗄️ Data | 🚀 Builder Mindset |
-|:---:|:---:|:---:|:---:|
-| Model development | Node.js REST APIs | PostgreSQL & MySQL | Startup founder |
-| RAG systems | Express.js | Data analysis | Ships fast, iterates faster |
-| Computer Vision | System design | ML pipelines | Learns by building |
-| Applied ML/AI | API integration | Database design | Real-world focus |
-
+  <!---->
 </div>
 
----
+<p align="center"><sub>Nour Atef</sub></p>
 
-## 📊 GitHub Analytics
-
-<div align="center">
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=NourAtef112&theme=tokyonight&hide_border=true&background=0D1117&ring=58A6FF&fire=FF7B2C&currStreakLabel=58A6FF)
-
-<br/>
-
-![Profile Details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=NourAtef112&theme=github_dark)
-
-<br/>
-
-![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=NourAtef112&theme=dracula)&nbsp;
-![Productive Time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=NourAtef112&theme=nord_dark&utcOffset=2)
-
-<br/>
-
-![Repos Per Language](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=NourAtef112&theme=radical)&nbsp;
-![Most Commit Language](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=NourAtef112&theme=dracula)
-
-</div>
-
----
-
-## 🌐 Let's Connect
-
-<div align="center">
-
-### Open to internships, research, and collaborations
-
-Whether you're building something with real impact, looking for an AI/ML engineer to join your team, or just want to talk shop — I'm always up for a good conversation.
-
-<br/>
-
-<a href="mailto:nouratef613@gmail.com">
-  <img src="https://img.shields.io/badge/📧%20Send%20Me%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-</a>&nbsp;
-<a href="https://www.linkedin.com/in/nour-atef-450ba7274">
-  <img src="https://img.shields.io/badge/💼%20Connect%20on%20LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-</a>
-
-<br/><br/>
-
-**⚡ Response time: under 24 hours &nbsp;|&nbsp; 🌍 Timezone: UTC+2 (EET) — Alexandria, Egypt**
-
-</div>
-
----
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling)
-
-*"The best AI engineers aren't just researchers — they're builders who understand both sides of the equation."*
-**— Nour Atef**
-
-</div>
+<p align="center"><sub>Nour Atef · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=nouratef112">GitSkins</a></sub></p>
